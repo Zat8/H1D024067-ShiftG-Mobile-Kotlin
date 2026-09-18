@@ -35,7 +35,11 @@ private val LightColorScheme = lightColorScheme(
     tertiary = PrimaryVariant,
     onTertiary = Color.White,
     background = Background,
-    surface = Surface
+    surface = Surface,
+    onBackground = Color(0xFF1B1B1B),
+    onSurface = Color(0xFF1B1B1B),
+    surfaceVariant = Color(0xFFE7E7E7),
+    onSurfaceVariant = Color(0xFF444444)
 )
 
 @Composable

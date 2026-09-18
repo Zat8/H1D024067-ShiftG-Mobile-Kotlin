@@ -10,3 +10,12 @@ Pertemuan 2_Basic Info
 
 Pertemuan 2_Hubungi Kami 
 ![ScreenShoots](Screenshoots/CallUs.png)  
+
+Tugas Pemmob Pertemuan 3  
+Membuat Katalog Jualan  
+
+Pertemuan 3_Light Theme  
+![ScreenShoots](Screenshoots/Pert3_Light.jpeg)  
+
+Pertemuan 3_Dark Theme  
+![ScreenShoots](Screenshoots/Pert3_Dark.jpeg)

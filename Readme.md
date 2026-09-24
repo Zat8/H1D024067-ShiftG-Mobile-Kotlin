@@ -18,4 +18,13 @@ Pertemuan 3_Light Theme
 ![ScreenShoots](Screenshoots/Pert3_Light.jpeg)  
 
 Pertemuan 3_Dark Theme  
-![ScreenShoots](Screenshoots/Pert3_Dark.jpeg)
+![ScreenShoots](Screenshoots/Pert3_Dark.jpeg)  
+
+Pertemuan 4_Daftar Barang  
+![ScreenShoots](Screenshoots/Pert4_Daftar_Produk.jpeg)  
+
+Pertemuan 4_Detail Barang  
+![ScreenShoots](Screenshoots/Pert4_Detail_produk.jpeg)  
+
+Pertemuan 4_Hubungi Kami  
+![ScreenShoots](Screenshoots/Pert4_Hubungi_Kami.jpeg)  

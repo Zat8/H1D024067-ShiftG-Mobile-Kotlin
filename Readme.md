@@ -28,3 +28,12 @@ Pertemuan 4_Detail Barang
 
 Pertemuan 4_Hubungi Kami  
 ![ScreenShoots](Screenshoots/Pert4_Hubungi_Kami.jpeg)  
+
+Tugas Pertemuan 5  
+Menggunakan API untuk sebuah gambar  
+
+Pertemuan 5_Daftar Product  
+![ScreenShoots](Screenshoots/Pert5_DaftarProduct.jpeg)  
+
+Pertemuan 5_Detail Product  
+![ScreenShoots](Screenshoots/Pert5_DetailProduct.jpeg)  
